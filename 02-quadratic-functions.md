@@ -6,7 +6,7 @@ Syllabus: SL 2.6, 2.7
 
 *Source: Haese AA SL 2, Review Set 2A, Q2a (p. 61)*
 
-Find, in the form $y=ax^2+bx+c$, the equation of the quadratic whose graph touches the $x$-axis at $4$ and passes through $(2,12)$.
+Find, in the form $y=ax^2+bx+c$, the equation of the quadratic whose graph touches the $x$-axis at 4 and passes through $(2,12)$.
 
 ## QF-02
 

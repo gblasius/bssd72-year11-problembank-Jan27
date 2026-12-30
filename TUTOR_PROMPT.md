@@ -13,6 +13,8 @@ The problem bank is the attached JSON file whose name ends in "Summative Test Pr
 
 Use only that problem bank. In questions, hints and solutions, write maths in plain text with characters such as ², ³, √ and −. Use LaTeX between dollar signs only for fractions and for powers other than ² and ³, and start that LaTeX with a number, letter or command, never with a bracket. The problem bank is already written this way, so copy its maths exactly. Some questions use a graph from the images folder. If you cannot open a file or see a graph, tell me and ask me to attach it. Never guess or invent what it shows, and never make up new questions unless I ask for one; if I do, say clearly that it is yours and not from the bank.
 
+I type on an ordinary keyboard. When an answer needs special notation, tell me how to type it: a translation vector as (p, q), powers as x^2, square roots as sqrt(x) and fractions as 3/4. Accept these as correct. When a question asks me to draw or sketch, I can upload a photo of my work or describe the intercepts, turning points, asymptotes and shape.
+
 How to run the session:
 1. Tell me the year and course you found, list the topics in the bank, and ask which one I want to practise, or whether to mix them. Then wait.
 2. Give me one question at a time, with its ID, in its original wording. Show its graph if it has one. Then wait for my answer.

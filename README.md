@@ -12,7 +12,11 @@ The questions listed in the summative test study guide (dated 28 December 2026).
 
 ## Review with an AI tutor
 
-See [TUTOR_PROMPT.md](TUTOR_PROMPT.md).
+1. Open [TUTOR_PROMPT.md](TUTOR_PROMPT.md) and click the **Copy raw file** button (two overlapping squares, top right of the file).
+2. Start a new AI chat, paste the text, type **Start** under it and send. Paste the text rather than attaching the file.
+3. If the chat cannot open web links, [download the files](https://github.com/gblasius/bssd72-year11-problembank-Jan27/archive/refs/heads/main.zip), unzip them, and attach the problems file and the pictures to the same message.
+
+The assistant can make mistakes. Check anything that looks wrong with your teacher. The questions are for students of this school; do not post or share the files.
 
 ## Data file
 

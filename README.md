@@ -20,4 +20,4 @@ All the problems are also in one file, [Year 11 0127 Summative Test Problems.jso
 
 ## Rights
 
-The questions come from Haese Mathematics textbooks, InThinking (thinkib.net) and OpenStax *Algebra and Trigonometry 2e*. They remain the property of their publishers, and InThinking material is for subscribing schools only. Keep this repository private.
+The questions come from Haese Mathematics textbooks, InThinking (thinkib.net) and OpenStax *Algebra and Trigonometry 2e*. They remain the property of their publishers, and InThinking material is for subscribing schools only.
